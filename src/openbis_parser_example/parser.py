@@ -1,7 +1,7 @@
 import os
 import time
 
-from bam_masterdata.datamodel.object_types import ExperimentalStep
+from bam_masterdata.datamodel.v0.object_types import ExperimentalStep
 from bam_masterdata.parsing import AbstractParser
 
 

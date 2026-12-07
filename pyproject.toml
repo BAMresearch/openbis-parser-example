@@ -24,7 +24,7 @@ maintainers = [
 ]
 license = { file = "LICENSE" }
 dependencies = [
-  "bam-masterdata>=0.15.0",
+  "bam-masterdata>=0.18.0",
 ]
 
 [project.urls]
